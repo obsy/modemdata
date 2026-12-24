@@ -12,23 +12,6 @@ bandwidth() {
 	esac
 }
 
-channeltoband()
-{
-	if [ $1 -ge 0 ] && [ $1 -le 599 ]; then
-		echo "1"
-	elif [ $1 -ge 1200 ] && [ $1 -le 1949 ]; then
-		echo "3"
-	elif [ $1 -ge 2750 ] && [ $1 -le 3449 ]; then
-		echo "7"
-	elif [ $1 -ge 3450 ] && [ $1 -le 3799 ]; then
-		echo "8"
-	elif [ $1 -ge 6150 ] && [ $1 -le 6449 ]; then
-		echo "20"
-	else
-		echo "?"
-	fi
-}
-
 
 O=$(sms_tool -d $DEVICE at "AT+MTSM=1")
 
@@ -259,8 +242,8 @@ if [ "x$MODE_NUM" = "x7" ]; then
 		if [ "$T" != "0xFFFFFFFF" ]; then
 			addon 34 "EARFCN DL" "$(printf "%d" "$T")"
 			if [ -z "$PB" ]; then
-				T1=$(channeltoband $(printf "%d" "$T"))
-				PB=$(band4g $T1)
+				T1=$(band_lte_from_earfcn "$(printf "%d" "$T")")
+				PB=$(band4g "$T1")
 				if [ -z "$BWP" ]; then
 					addon 30 "Primary band" "$PB"
 				else
@@ -315,8 +298,8 @@ IFS="
 				case $IDX in
 					1)
 						if [ -z "$S1B" ]; then
-							T1=$(channeltoband $(printf "%d" "$T"))
-							S1B=$(band4g $T1)
+							T1=$(band_lte_from_earfcn "$(printf "%d" "$T")")
+							S1B=$(band4g "$T1")
 							if [ -z "$BWS1" ]; then
 								addon $POS "(S1) band" "$S1B"
 							else
@@ -327,8 +310,8 @@ IFS="
 						;;
 					2)
 						if [ -z "$S2B" ]; then
-							T1=$(channeltoband $(printf "%d" "$T"))
-							S2B=$(band4g $T1)
+							T1=$(band_lte_from_earfcn "$(printf "%d" "$T")")
+							S2B=$(band4g "$T1")
 							if [ -z "$BWS2" ]; then
 								addon $POS "(S2) band" "$S2B"
 							else
@@ -339,8 +322,8 @@ IFS="
 						;;
 					3)
 						if [ -z "$S3B" ]; then
-							T1=$(channeltoband $(printf "%d" "$T"))
-							S3B=$(band4g $T1)
+							T1=$(band_lte_from_earfcn "$(printf "%d" "$T")")
+							S3B=$(band4g "$T1")
 							if [ -z "$BWS3" ]; then
 								addon $POS "(S3) band" "$S3B"
 							else
@@ -351,8 +334,8 @@ IFS="
 						;;
 					4)
 						if [ -z "$S4B" ]; then
-							T1=$(channeltoband $(printf "%d" "$T"))
-							S4B=$(band4g $T1)
+							T1=$(band_lte_from_earfcn "$(printf "%d" "$T")")
+							S4B=$(band4g "$T1")
 							if [ -z "$BWS4" ]; then
 								addon $POS "(S4) band" "$S4B"
 							else

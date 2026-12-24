@@ -1,22 +1,5 @@
 # Telit LM940
 
-channeltoband()
-{
-	if [ $1 -ge 0 ] && [ $1 -le 599 ]; then
-		echo "1"
-	elif [ $1 -ge 1200 ] && [ $1 -le 1949 ]; then
-		echo "3"
-	elif [ $1 -ge 2750 ] && [ $1 -le 3449 ]; then
-		echo "7"
-	elif [ $1 -ge 3450 ] && [ $1 -le 3799 ]; then
-		echo "8"
-	elif [ $1 -ge 6150 ] && [ $1 -le 6449 ]; then
-		echo "20"
-	else
-		echo "0"
-	fi
-}
-
 if [ "$REGOK" = "1" ]; then
 
 if [ "x$MODE_NUM" = "x7" ]; then
@@ -38,9 +21,9 @@ if [ "x$MODE_NUM" = "x7" ]; then
 
 	T=$(echo "$O" | awk -F[,:] '/^#CAINFO/ {print $3}')
 	if [ -n "$T" ]; then
-		T1=$(channeltoband $T)
-		addon 30 "Primary band" "$(band4g $T1)"
-		MODE="LTE $(band4g $T1)"
+		T1=$(band_lte_from_earfcn "$T")
+		addon 30 "Primary band" "$(band4g "$T1")"
+		MODE="LTE $(band4g "$T1")"
 	fi
 	T=$(echo "$O" | awk -F[,:] '/^#CAINFO/ {print $5}')
 	[ -n "$T" ] && addon 33 "PCI" "$T"
@@ -55,9 +38,9 @@ if [ "x$MODE_NUM" = "x7" ]; then
 
 	T=$(echo "$O" | awk -F[,:] '/^#CAINFO/ {print $15}')
 	if [ -n "$T" ]; then
-		T1=$(channeltoband $T)
-		addon 50 "(S1) band" "$(band4g $T1)"
-		MODE="${MODE/LTE/LTE-A} / $(band4g $T1)"
+		T1=$(band_lte_from_earfcn "$T")
+		addon 50 "(S1) band" "$(band4g "$T1")"
+		MODE="${MODE/LTE/LTE-A} / $(band4g "$T1")"
 	fi
 	T=$(echo "$O" | awk -F[,:] '/^#CAINFO/ {print $17}')
 	[ -n "$T" ] && addon 53 "(S1) PCI" "$T"
@@ -72,9 +55,9 @@ if [ "x$MODE_NUM" = "x7" ]; then
 
 	T=$(echo "$O" | awk -F[,:] '/^#CAINFO/ {print $26}')
 	if [ -n "$T" ]; then
-		T1=$(channeltoband $T)
-		addon 60 "(S2) band" "$(band4g $T1)"
-		MODE="${MODE} / $(band4g $T1)"
+		T1=$(band_lte_from_earfcn "$T")
+		addon 60 "(S2) band" "$(band4g "$T1")"
+		MODE="${MODE} / $(band4g "$T1")"
 	fi
 	T=$(echo "$O" | awk -F[,:] '/^#CAINFO/ {print $28}')
 	[ -n "$T" ] && addon 63 "(S2) PCI" "$T"

@@ -14,6 +14,7 @@ FORCE_PLMN=$2
 [ "x$FORCE_PLMN" = "x1" ] || FORCE_PLMN=""
 
 . /usr/share/libubox/jshn.sh
+. /usr/share/modemdata/libs/bands
 
 mmcli -m "$DEVICE" --signal-setup=3 >/dev/null 2>&1
 
@@ -160,9 +161,8 @@ if [ -c "$QDEV" ] && command -v qmicli >/dev/null 2>&1; then
 	IFS=$_OIFS
 	NR=$(qmicli -p -d "$QDEV" --nas-get-cell-location-info 2>/dev/null | awk -F"$SQ" '/5GNR ARFCN/{print $2;exit}')
 	if [ -n "$NR" ] && [ "$NR" -gt 0 ] 2>/dev/null; then
-		if [ "$NR" -lt 600000 ]; then F=$((NR * 5 / 1000)); else F=$((3000 + (NR - 600000) * 15 / 1000)); fi
-		NB="NR ($F MHz)"
-		[ "$F" -ge 3300 ] && [ "$F" -le 3800 ] && NB="n78"
+		NB=$(band5g "$(band_5g_from_earfcn "$NR")")
+		NB=${NB%% *}
 		_MODE="5G NSA"
 		[ -n "$PB" ] && _MODE="5G NSA ($PB + $NB)"
 		N=$((N + 1)); I=$((40 + N * 10))

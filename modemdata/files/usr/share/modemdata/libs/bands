@@ -1,0 +1,325 @@
+#
+# (c) 2026 Cezary Jackiewicz <cezary@eko.one.pl>
+#
+
+band4g() {
+# see https://en.wikipedia.org/wiki/LTE_frequency_bands
+	if [ "$1" = '?' ]; then
+		echo '?'
+		return
+	fi
+	echo -n "B${1}"
+	case "${1}" in
+		"1") echo " (2100 MHz)";;
+		"2") echo " (1900 MHz)";;
+		"3") echo " (1800 MHz)";;
+		"4") echo " (1700 MHz)";;
+		"5") echo " (850 MHz)";;
+		"6") echo " (800 MHz)";;
+		"7") echo " (2600 MHz)";;
+		"8") echo " (900 MHz)";;
+		"9") echo " (1800 MHz)";;
+		"10") echo " (1700 MHz)";;
+		"11") echo " (1500 MHz)";;
+		"12") echo " (700 MHz)";;
+		"13") echo " (700 MHz)";;
+		"14") echo " (700 MHz)";;
+		"17") echo " (700 MHz)";;
+		"18") echo " (850 MHz)";;
+		"19") echo " (850 MHz)";;
+		"20") echo " (800 MHz)";;
+		"21") echo " (1500 MHz)";;
+		"22") echo " (3500 MHz)";;
+		"23") echo " (2000 MHz)";;
+		"24") echo " (1600 MHz)";;
+		"25") echo " (1900 MHz)";;
+		"26") echo " (850 MHz)";;
+		"27") echo " (800 MHz)";;
+		"28") echo " (700 MHz)";;
+		"29") echo " (700 MHz)";;
+		"30") echo " (2300 MHz)";;
+		"31") echo " (450 MHz)";;
+		"32") echo " (1500 MHz)";;
+		"33") echo " (1900 MHz)";;
+		"34") echo " (2000 MHz)";;
+		"35") echo " (1900 MHz)";;
+		"36") echo " (1900 MHz)";;
+		"37") echo " (1900 MHz)";;
+		"38") echo " (2600 MHz)";;
+		"39") echo " (1900 MHz)";;
+		"40") echo " (2300 MHz)";;
+		"41") echo " (2500 MHz)";;
+		"42") echo " (3500 MHz)";;
+		"43") echo " (3700 MHz)";;
+		"44") echo " (700 MHz)";;
+		"45") echo " (1500 MHz)";;
+		"46") echo " (5200 MHz)";;
+		"47") echo " (5900 MHz)";;
+		"48") echo " (3500 MHz)";;
+		"49") echo " (3500 MHz)";;
+		"50") echo " (1500 MHz)";;
+		"51") echo " (1500 MHz)";;
+		"52") echo " (3300 MHz)";;
+		"53") echo " (2400 MHz)";;
+		"54") echo " (1600 MHz)";;
+		"65") echo " (2100 MHz)";;
+		"66") echo " (1700 MHz)";;
+		"67") echo " (700 MHz)";;
+		"68") echo " (700 MHz)";;
+		"69") echo " (2600 MHz)";;
+		"70") echo " (1700 MHz)";;
+		"71") echo " (600 MHz)";;
+		"72") echo " (450 MHz)";;
+		"73") echo " (450 MHz)";;
+		"74") echo " (1500 MHz)";;
+		"75") echo " (1500 MHz)";;
+		"76") echo " (1500 MHz)";;
+		"85") echo " (700 MHz)";;
+		"87") echo " (410 MHz)";;
+		"88") echo " (410 MHz)";;
+		"103") echo " (700 MHz)";;
+		"106") echo " (900 MHz)";;
+		"107") echo " (600 MHz)";;
+		"108") echo " (500 MHz)";;
+		"111") echo " (1800 MHz)";;
+		"112") echo " (500 MHz)";;
+		"113") echo " (600 MHz)";;
+		"246") echo " (1500 MHz)";;
+		"249") echo " (1600 MHz)";;
+		"252") echo " (2100 MHz)";;
+		"253") echo " (1600 MHz)";;
+		"254") echo " (2400 MHz)";;
+		"255") echo " (1600 MHz)";;
+		"256") echo " (2100 MHz)";;
+		"*") echo "";;
+	esac
+}
+
+band5g() {
+# see https://en.wikipedia.org/wiki/5G_NR_frequency_bands
+	if [ "$1" = '?' ]; then
+		echo '?'
+		return
+	fi
+	echo -n "n${1}"
+	case "${1}" in
+		"1") echo " (2100 MHz)";;
+		"2") echo " (1900 MHz)";;
+		"3") echo " (1800 MHz)";;
+		"5") echo " (850 MHz)";;
+		"7") echo " (2600 MHz)";;
+		"8") echo " (900 MHz)";;
+		"12") echo " (700 MHz)";;
+		"13") echo " (700 MHz)";;
+		"14") echo " (700 MHz)";;
+		"18") echo " (850 MHz)";;
+		"20") echo " (800 MHz)";;
+		"24") echo " (1600 MHz)";;
+		"25") echo " (1900 MHz)";;
+		"26") echo " (850 MHz)";;
+		"28") echo " (700 MHz)";;
+		"29") echo " (700 MHz)";;
+		"30") echo " (2300 MHz)";;
+		"31") echo " (450 MHz)";;
+		"34") echo " (2100 MHz)";;
+		"38") echo " (2600 MHz)";;
+		"39") echo " (1900 MHz)";;
+		"40") echo " (2300 MHz)";;
+		"41") echo " (2500 MHz)";;
+		"46") echo " (5200 MHz)";;
+		"47") echo " (5900 MHz)";;
+		"48") echo " (3500 MHz)";;
+		"50") echo " (1500 MHz)";;
+		"51") echo " (1500 MHz)";;
+		"53") echo " (2400 MHz)";;
+		"54") echo " (1600 MHz)";;
+		"65") echo " (2100 MHz)";;
+		"66") echo " (1700/2100 MHz)";;
+		"67") echo " (700 MHz)";;
+		"68") echo " (700 MHz)";;
+		"70") echo " (2000 MHz)";;
+		"71") echo " (600 MHz)";;
+		"72") echo " (450 MHz)";;
+		"74") echo " (1500 MHz)";;
+		"75") echo " (1500 MHz)";;
+		"76") echo " (1500 MHz)";;
+		"77") echo " (3700 MHz)";;
+		"78") echo " (3500 MHz)";;
+		"79") echo " (4500 MHz)";;
+		"80") echo " (1800 MHz)";;
+		"81") echo " (900 MHz)";;
+		"82") echo " (800 MHz)";;
+		"83") echo " (700 MHz)";;
+		"84") echo " (2100 MHz)";;
+		"85") echo " (700 MHz)";;
+		"86") echo " (1700 MHz)";;
+		"87") echo " (400 MHz)";;
+		"88") echo " (400 MHz)";;
+		"89") echo " (850 MHz)";;
+		"90") echo " (2500 MHz)";;
+		"91") echo " (800/1500 MHz)";;
+		"92") echo " (800/1500 MHz)";;
+		"93") echo " (900/1500 MHz)";;
+		"94") echo " (900/1500 MHz)";;
+		"95") echo " (2100 MHz)";;
+		"96") echo " (6000 MHz)";;
+		"97") echo " (2300 MHz)";;
+		"98") echo " (1900 MHz)";;
+		"99") echo " (1600 MHz)";;
+		"100") echo " (900 MHz)";;
+		"101") echo " (1900 MHz)";;
+		"102") echo " (6200 MHz)";;
+		"104") echo " (6700 MHz)";;
+		"105") echo " (600 MHz)";;
+		"106") echo " (900 MHz)";;
+		"109") echo " (700/1500 MHz)";;
+		"110") echo " (1400 MHz)";;
+		"247") echo " (14 GHz)";;
+		"248") echo " (14 GHz)";;
+		"250") echo " (1600 MHz)";;
+		"251") echo " (1600 MHz)";;
+		"252") echo " (2100 MHz)";;
+		"253") echo " (1600 MHz)";;
+		"254") echo " (2400 MHz)";;
+		"255") echo " (1600 MHz)";;
+		"256") echo " (2100 MHz)";;
+		"257") echo " (28 GHz)";;
+		"258") echo " (26 GHz)";;
+		"259") echo " (41 GHz)";;
+		"260") echo " (39 GHz)";;
+		"261") echo " (28 GHz)";;
+		"262") echo " (47 GHz)";;
+		"263") echo " (60 GHz)";;
+		"508") echo " (14 GHz)";;
+		"509") echo " (14 GHz)";;
+		"510") echo " (28 GHz)";;
+		"511") echo " (28 GHz)";;
+		"512") echo " (28 GHz)";;
+		"*") echo "";;
+	esac
+}
+
+# E-UTRA downlink EARFCN ranges, 3GPP TS 36.101 Table 5.7.3-1.
+band_lte_from_earfcn() {
+	local E
+	case "${1:-}" in
+		''|*[!0-9]*) echo '?'; return;;
+	esac
+	E="$1"
+	[ "$E" -le 73485 ] 2>/dev/null || { echo '?'; return; }
+	if [ "$E" -ge 0 ] && [ "$E" -le 599 ]; then echo 1
+	elif [ "$E" -ge 600 ] && [ "$E" -le 1199 ]; then echo 2
+	elif [ "$E" -ge 1200 ] && [ "$E" -le 1949 ]; then echo 3
+	elif [ "$E" -ge 1950 ] && [ "$E" -le 2399 ]; then echo 4
+	elif [ "$E" -ge 2400 ] && [ "$E" -le 2649 ]; then echo 5
+	elif [ "$E" -ge 2650 ] && [ "$E" -le 2749 ]; then echo 6
+	elif [ "$E" -ge 2750 ] && [ "$E" -le 3449 ]; then echo 7
+	elif [ "$E" -ge 3450 ] && [ "$E" -le 3799 ]; then echo 8
+	elif [ "$E" -ge 3800 ] && [ "$E" -le 4149 ]; then echo 9
+	elif [ "$E" -ge 4150 ] && [ "$E" -le 4749 ]; then echo 10
+	elif [ "$E" -ge 4750 ] && [ "$E" -le 4949 ]; then echo 11
+	elif [ "$E" -ge 5010 ] && [ "$E" -le 5179 ]; then echo 12
+	elif [ "$E" -ge 5180 ] && [ "$E" -le 5279 ]; then echo 13
+	elif [ "$E" -ge 5280 ] && [ "$E" -le 5379 ]; then echo 14
+	elif [ "$E" -ge 5730 ] && [ "$E" -le 5849 ]; then echo 17
+	elif [ "$E" -ge 5850 ] && [ "$E" -le 5999 ]; then echo 18
+	elif [ "$E" -ge 6000 ] && [ "$E" -le 6149 ]; then echo 19
+	elif [ "$E" -ge 6150 ] && [ "$E" -le 6449 ]; then echo 20
+	elif [ "$E" -ge 6450 ] && [ "$E" -le 6599 ]; then echo 21
+	elif [ "$E" -ge 6600 ] && [ "$E" -le 7399 ]; then echo 22
+	elif [ "$E" -ge 7500 ] && [ "$E" -le 7699 ]; then echo 23
+	elif [ "$E" -ge 7700 ] && [ "$E" -le 8039 ]; then echo 24
+	elif [ "$E" -ge 8040 ] && [ "$E" -le 8689 ]; then echo 25
+	elif [ "$E" -ge 8690 ] && [ "$E" -le 9039 ]; then echo 26
+	elif [ "$E" -ge 9040 ] && [ "$E" -le 9209 ]; then echo 27
+	elif [ "$E" -ge 9210 ] && [ "$E" -le 9659 ]; then echo 28
+	elif [ "$E" -ge 9660 ] && [ "$E" -le 9769 ]; then echo 29
+	elif [ "$E" -ge 9770 ] && [ "$E" -le 9869 ]; then echo 30
+	elif [ "$E" -ge 9870 ] && [ "$E" -le 9919 ]; then echo 31
+	elif [ "$E" -ge 9920 ] && [ "$E" -le 10359 ]; then echo 32
+	elif [ "$E" -ge 36000 ] && [ "$E" -le 36199 ]; then echo 33
+	elif [ "$E" -ge 36200 ] && [ "$E" -le 36349 ]; then echo 34
+	elif [ "$E" -ge 36350 ] && [ "$E" -le 36949 ]; then echo 35
+	elif [ "$E" -ge 36950 ] && [ "$E" -le 37549 ]; then echo 36
+	elif [ "$E" -ge 37550 ] && [ "$E" -le 37749 ]; then echo 37
+	elif [ "$E" -ge 37750 ] && [ "$E" -le 38249 ]; then echo 38
+	elif [ "$E" -ge 38250 ] && [ "$E" -le 38649 ]; then echo 39
+	elif [ "$E" -ge 38650 ] && [ "$E" -le 39649 ]; then echo 40
+	elif [ "$E" -ge 39650 ] && [ "$E" -le 41589 ]; then echo 41
+	elif [ "$E" -ge 41590 ] && [ "$E" -le 43589 ]; then echo 42
+	elif [ "$E" -ge 43590 ] && [ "$E" -le 45589 ]; then echo 43
+	elif [ "$E" -ge 45590 ] && [ "$E" -le 46589 ]; then echo 44
+	elif [ "$E" -ge 46590 ] && [ "$E" -le 46789 ]; then echo 45
+	elif [ "$E" -ge 46790 ] && [ "$E" -le 54539 ]; then echo 46
+	elif [ "$E" -ge 54540 ] && [ "$E" -le 55239 ]; then echo 47
+	elif [ "$E" -ge 55240 ] && [ "$E" -le 56739 ]; then echo 48
+	elif [ "$E" -ge 56740 ] && [ "$E" -le 58239 ]; then echo 49
+	elif [ "$E" -ge 58240 ] && [ "$E" -le 59089 ]; then echo 50
+	elif [ "$E" -ge 59090 ] && [ "$E" -le 59139 ]; then echo 51
+	elif [ "$E" -ge 59140 ] && [ "$E" -le 60139 ]; then echo 52
+	elif [ "$E" -ge 60140 ] && [ "$E" -le 60254 ]; then echo 53
+	elif [ "$E" -ge 60255 ] && [ "$E" -le 60304 ]; then echo 54
+	elif [ "$E" -ge 65536 ] && [ "$E" -le 66435 ]; then echo 65
+	elif [ "$E" -ge 66436 ] && [ "$E" -le 67335 ]; then echo 66
+	elif [ "$E" -ge 67336 ] && [ "$E" -le 67535 ]; then echo 67
+	elif [ "$E" -ge 67536 ] && [ "$E" -le 67835 ]; then echo 68
+	elif [ "$E" -ge 67836 ] && [ "$E" -le 68335 ]; then echo 69
+	elif [ "$E" -ge 68336 ] && [ "$E" -le 68585 ]; then echo 70
+	elif [ "$E" -ge 68586 ] && [ "$E" -le 68935 ]; then echo 71
+	elif [ "$E" -ge 68936 ] && [ "$E" -le 68985 ]; then echo 72
+	elif [ "$E" -ge 68986 ] && [ "$E" -le 69035 ]; then echo 73
+	elif [ "$E" -ge 69036 ] && [ "$E" -le 69465 ]; then echo 74
+	elif [ "$E" -ge 69466 ] && [ "$E" -le 70315 ]; then echo 75
+	elif [ "$E" -ge 70316 ] && [ "$E" -le 70365 ]; then echo 76
+	elif [ "$E" -ge 70366 ] && [ "$E" -le 70545 ]; then echo 85
+	elif [ "$E" -ge 70546 ] && [ "$E" -le 70595 ]; then echo 87
+	elif [ "$E" -ge 70596 ] && [ "$E" -le 70645 ]; then echo 88
+	elif [ "$E" -ge 70646 ] && [ "$E" -le 70655 ]; then echo 103
+	elif [ "$E" -ge 70656 ] && [ "$E" -le 70705 ]; then echo 106
+	elif [ "$E" -ge 73386 ] && [ "$E" -le 73485 ]; then echo 111
+	else echo '?'
+	fi
+}
+
+# NR-ARFCN downlink ranges. Keep the existing priority where bands overlap
+band_5g_from_earfcn() {
+	local E
+	case "${1:-}" in
+		''|*[!0-9]*) echo '?'; return;;
+	esac
+	E="$1"
+	[ "$E" -le 2337499 ] 2>/dev/null || { echo '?'; return; }
+	if [ "$E" -ge 123400 ] && [ "$E" -le 130400 ]; then echo 71
+	elif [ "$E" -ge 143400 ] && [ "$E" -le 145600 ]; then echo 29
+	elif [ "$E" -ge 145800 ] && [ "$E" -le 149200 ]; then echo 12
+	elif [ "$E" -ge 145600 ] && [ "$E" -le 149200 ]; then echo 85
+	elif [ "$E" -ge 151600 ] && [ "$E" -le 160600 ]; then echo 28
+	elif [ "$E" -ge 158200 ] && [ "$E" -le 164200 ]; then echo 20
+	elif [ "$E" -ge 171800 ] && [ "$E" -le 178800 ]; then echo 26
+	elif [ "$E" -ge 185000 ] && [ "$E" -le 192000 ]; then echo 8
+	elif [ "$E" -ge 285400 ] && [ "$E" -le 286400 ]; then echo 76
+	elif [ "$E" -ge 286400 ] && [ "$E" -le 303400 ]; then echo 50
+	elif [ "$E" -ge 295000 ] && [ "$E" -le 303600 ]; then echo 74
+	elif [ "$E" -ge 361000 ] && [ "$E" -le 376000 ]; then echo 3
+	elif [ "$E" -ge 386000 ] && [ "$E" -le 398000 ]; then echo 2
+	elif [ "$E" -ge 386000 ] && [ "$E" -le 399000 ]; then echo 25
+	elif [ "$E" -ge 399000 ] && [ "$E" -le 404000 ]; then echo 70
+	elif [ "$E" -ge 422000 ] && [ "$E" -le 434000 ]; then echo 1
+	elif [ "$E" -ge 422000 ] && [ "$E" -le 440000 ]; then echo 65
+	elif [ "$E" -ge 470000 ] && [ "$E" -le 472000 ]; then echo 30
+	elif [ "$E" -ge 460000 ] && [ "$E" -le 480000 ]; then echo 40
+	elif [ "$E" -ge 496700 ] && [ "$E" -le 499000 ]; then echo 53
+	elif [ "$E" -ge 514000 ] && [ "$E" -le 524000 ]; then echo 38
+	elif [ "$E" -ge 524000 ] && [ "$E" -le 538000 ]; then echo 7
+	elif [ "$E" -ge 499200 ] && [ "$E" -le 538000 ]; then echo 41
+	elif [ "$E" -ge 636667 ] && [ "$E" -le 646666 ]; then echo 48
+	elif [ "$E" -ge 620000 ] && [ "$E" -le 653333 ]; then echo 78
+	elif [ "$E" -ge 620000 ] && [ "$E" -le 680000 ]; then echo 77
+	elif [ "$E" -ge 693334 ] && [ "$E" -le 733333 ]; then echo 79
+	elif [ "$E" -ge 2016667 ] && [ "$E" -le 2070832 ]; then echo 258
+	elif [ "$E" -ge 2054166 ] && [ "$E" -le 2104165 ]; then echo 257
+	elif [ "$E" -ge 2229166 ] && [ "$E" -le 2279165 ]; then echo 260
+	elif [ "$E" -ge 2270833 ] && [ "$E" -le 2337499 ]; then echo 259
+	else echo '?'
+	fi
+}

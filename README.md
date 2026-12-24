@@ -20,6 +20,11 @@ via ModemManager
 /usr/share/modemdata/product_modemmanager.sh <device>
 ```
 
+via wwand
+```
+/usr/share/modemdata/product_wwand.sh <device>
+```
+
 ## connection parameters
 
 via serial port
@@ -36,6 +41,11 @@ via ModemManager
 via QMI/MBIM
 ```
 /usr/share/modemdata/params_qmi.sh <device> [0|1 force PLMN from file] [0|1 MBIM device]
+```
+
+via wwand
+```
+/usr/share/modemdata/params_wwand.sh <device> [0|1 force PLMN from file]
 ```
 
 # Precompiled packages (ipk)
