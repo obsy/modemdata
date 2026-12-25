@@ -44,6 +44,7 @@
 20826;France;NRJ Mobile
 20828;France;AIF
 20888;France;Bouygues
+21210;Monaco;Monaco Telecom
 21303;Andorra;Som, Mobiland
 21401;Spain;Vodafone
 21402;Spain;Cube Móvil
@@ -85,7 +86,7 @@
 22210;Italy;Vodafone
 22230;Italy;RFI
 22233;Italy;PosteMobile
-22234;Italy;BT Mobile
+22234;Italy;BT Mobile/BT Enìa
 22235;Italy;Lycamobile
 22236;Italy;Digi Mobil
 22238;Italy;Linkem
@@ -206,13 +207,14 @@
 24209;Norway;Com4
 24214;Norway;ice
 24223;Norway;Lycamobile
+24403;Finland;DNA
 24405;Finland;Elisa
 24407;Finland;Nokia
 24412;Finland;DNA
 24414;Finland;Ålcom
-24421;Finland;Elisa-
+24421;Finland;Elisa- Saunalahti
 24433;Finland;VIRVE
-24436;Finland;Telia
+24436;Finland;Telia / DNA
 24491;Finland;Telia
 24601;Lithuania;Telia
 24602;Lithuania;BITĖ
@@ -264,7 +266,7 @@
 25503;Ukraine;Kyivstar
 25504;Ukraine;Intertelecom
 25506;Ukraine;lifecell
-25507;Ukraine;3Mob
+25507;Ukraine;3Mob /  Lycamobile
 25701;Belarus;A1
 25702;Belarus;MTS
 25704;Belarus;life:)
@@ -327,6 +329,7 @@
 27412;Iceland;Tal
 27601;Albania;ONE
 27602;Albania;Vodafone
+27603;Albania;ONE
 27801;Malta;Epic
 27821;Malta;GO
 27877;Malta;Melita
@@ -373,7 +376,7 @@
 29702;Montenegro;telekom.me
 29703;Montenegro;m:tel
 302131;Canada;Xplore
-302220;Canada;Koodo Mobile
+302220;Canada;Telus Mobility, Koodo Mobile, Public Mobile
 302270;Canada;EastLink
 302300;Canada;ECOTEL
 302301;Canada;ECOTEL
@@ -387,7 +390,7 @@
 302490;Canada;Freedom Mobile
 302500;Canada;Videotron
 302510;Canada;Videotron
-302520;Canada;Vidéotron
+302520;Canada;Rogers (Vidéotron MOCN)
 302530;Canada;Keewaytinook Mobile
 302590;Canada;Quadro Mobility
 302610;Canada;Bell Mobility
@@ -403,7 +406,7 @@
 302760;Canada;Public Mobile
 302780;Canada;SaskTel
 302790;Canada;NetSet
-302880;Canada;Bell
+302880;Canada;Bell / Telus / SaskTel
 302940;Canada;Wightman Mobility
 30802;Saint Pierre and Miquelon;GLOBALTEL
 310004;United States of America;Verizon
@@ -480,11 +483,11 @@
 311882;United States of America;T-Mobile
 311970;United States of America;Big River Broadband
 312030;United States of America;Bravado Wireless
-312080;United States of America;SyncSouth
 312120;United States of America;Appalachian Wireless
 312130;United States of America;Appalachian Wireless
 312150;United States of America;NorthwestCell
 312160;United States of America;Chat Mobility
+312190;United States of America;T-Mobile
 312300;United States of America;telna Mobile
 312330;United States of America;Nemont
 312370;United States of America;Choice Wireless
@@ -500,7 +503,6 @@
 313040;United States of America;NNTC Wireless
 313100;United States of America;FirstNet
 313340;United States of America;Dish
-313460;United States of America;mobi
 313510;United States of America;Claro
 313770;United States of America;Tango Extend
 313790;United States of America;Liberty
@@ -514,7 +516,7 @@
 330110;Puerto Rico;Claro Puerto Rico
 334020;Mexico;Telcel
 334030;Mexico;Movistar
-334050;Mexico;Unefon
+334050;Mexico;AT&T / Unefon
 334090;Mexico;AT&T
 334140;Mexico;Red Compartida
 334150;Mexico;Ultranet
@@ -584,7 +586,6 @@
 40002;Azerbaijan;Bakcell
 40003;Azerbaijan;FONEX
 40004;Azerbaijan;Nar Mobile
-40006;Azerbaijan;Naxtel
 40101;Kazakhstan;Beeline
 40102;Kazakhstan;Kcell
 40107;Kazakhstan;Altel
@@ -609,17 +610,20 @@
 40430;India;Vi India
 40431;India;AirTel
 40434;India;BSNL Mobile
+40436;India;Reliance
 40438;India;BSNL Mobile
 40440;India;AirTel
 40443;India;Vi India
 40445;India;Airtel
 40446;India;Vi India
 40449;India;Airtel
+40450;India;Reliance
 40451;India;BSNL Mobile
 40452;India;Reliance
 40453;India;BSNL Mobile
 40454;India;BSNL Mobile
 40455;India;BSNL Mobile
+40456;India;Vi India
 40457;India;BSNL Mobile
 40458;India;BSNL Mobile
 40459;India;BSNL Mobile
@@ -653,7 +657,10 @@
 40496;India;AirTel (Haryana)
 40497;India;AirTel (UP-West)
 40498;India;AirTel (Gujarat)
+40503;India;Reliance
 405048;India;INDIAN RAILWAYS GSM-R
+40504;India;Reliance
+40505;India;Reliance
 40506;India;Reliance
 40507;India;Reliance
 40508;India;Reliance
@@ -728,6 +735,7 @@
 41401;Myanmar;MPT
 41403;Myanmar;CDMA800
 41405;Myanmar;Ooredoo
+41406;Myanmar;ATOM
 41409;Myanmar;Mytel
 41420;Myanmar;ACS
 41421;Myanmar;ACS
@@ -754,7 +762,7 @@
 41904;Kuwait;STC
 42001;Saudi Arabia;Al Jawal (STC )
 42003;Saudi Arabia;Mobily
-42004;Saudi Arabia;Zain
+42004;Saudi Arabia;Zain SA
 42005;Saudi Arabia;Virgin Mobile
 42006;Saudi Arabia;Lebara Mobile
 42021;Saudi Arabia;RGSM
@@ -799,6 +807,7 @@
 42899;Mongolia;Mobicom
 42901;Nepal;Namaste / NT Mobile / Sky Phone
 42902;Nepal;Ncell
+42903;Nepal;UTL
 42904;Nepal;SmartCell
 43202;Iran;ApTel, AzarTel
 43206;Iran;Arian-Tel
@@ -807,13 +816,17 @@
 43211;Iran;IR-TCI (Hamrah-e-Avval)
 43212;Iran;Avacell (HiWEB)
 43214;Iran;TKC/KFZO
+43220;Iran;RighTel
 43232;Iran;Taliya
 43235;Iran;MTN Irancell
 43244;Iran;Mobinnet
 43245;Iran;Zi-Tel
 43246;Iran;HiWEB
 43250;Iran;Shatel Mobile
+43290;Iran;Iraphone
+43293;Iran;Farzanegan Pars
 43293;Iran;Iraphone
+43299;Iran;TCI
 43403;Uzbekistan;UzMobile
 43404;Uzbekistan;Beeline
 43405;Uzbekistan;Ucell
@@ -843,7 +856,9 @@
 44052;Japan;au
 44053;Japan;au
 44054;Japan;au
+44055;Japan;au
 45002;South Korea;KT
+45004;South Korea;KT
 45005;South Korea;SKTelecom
 45006;South Korea;LG U+
 45008;South Korea;olleh
@@ -863,9 +878,9 @@
 45408;Hong Kong;Truphone
 45412;Hong Kong;CMCC HK
 45413;Hong Kong;CMCC HK
-45416;Hong Kong;PCCW Mobile
-45419;Hong Kong;PCCW Mobile
-45420;Hong Kong;PCCW Mobile
+45416;Hong Kong;PCCW Mobile (2G)
+45419;Hong Kong;PCCW Mobile (3G)
+45420;Hong Kong;PCCW Mobile (4G)
 45431;Hong Kong;CTExcel
 45501;Macau;CTM
 45505;Macau;3 Macau
@@ -890,7 +905,8 @@
 46015;China;China Broadnet
 46020;China;China Tietong
 46601;Taiwan;FarEasTone
-46605;Taiwan;Gt
+46605;Taiwan;FarEasTone
+46612;Taiwan;FarEasTone
 46689;Taiwan;T Star
 46692;Taiwan;Chunghwa
 46697;Taiwan;Taiwan Mobile
@@ -927,6 +943,7 @@
 50519;Australia;Lycamobile
 50538;Australia;Truphone
 50562;Australia;NBN
+50565;Australia;Digital Soul
 50568;Australia;NBN
 50571;Australia;Telstra
 50572;Australia;Telstra
@@ -941,16 +958,15 @@
 51401;East Timor;Telkomcel
 51402;East Timor;TT
 51403;East Timor;Telemor
+51501;Philippines;G Starlink
 51502;Philippines;Globe
 51503;Philippines;SMART
-51505;Philippines;Sun Cellular
 51566;Philippines;DITO
 52001;Thailand;AIS
 52002;Thailand;my by NT
 52003;Thailand;AIS
 52004;Thailand;TrueMove H
 52005;Thailand;dtac
-52015;Thailand;AIS-T / NT Mobile
 52018;Thailand;dtac
 52099;Thailand;TrueMove
 52501;Singapore;SingTel
@@ -966,6 +982,7 @@
 53001;New Zealand;One NZ
 53002;New Zealand;Spark
 53005;New Zealand;Spark
+53013;New Zealand;One NZ
 53024;New Zealand;2degrees
 53602;Nauru;Digicel
 53701;Papua New Guinea;bmobile
@@ -1006,8 +1023,8 @@
 60301;Algeria;Mobilis
 60302;Algeria;Djezzy
 60303;Algeria;Ooredoo
-60307;Algeria;AT
 60309;Algeria;AT
+60321;Algeria;ANESRIF
 60400;Morocco;Orange Morocco
 60401;Morocco;IAM
 60402;Morocco;INWI
@@ -1089,6 +1106,7 @@
 62207;Chad;Salam
 62301;Central African Republic;Moov
 62302;Central African Republic;TC
+62303;Central African Republic;Orange
 62304;Central African Republic;Azur
 62401;Cameroon;MTN Cameroon
 62402;Cameroon;Orange
@@ -1120,10 +1138,10 @@
 63207;Guinea-Bissau;Guinetel
 63301;Seychelles;Cable & Wireless
 63310;Seychelles;Airtel
-63401;Sudan;Zain
+63401;Sudan;Zain SD
 63402;Sudan;MTN
-63405;Sudan;canar
 63407;Sudan;Sudani One
+63409;Sudan;khartoum INC
 63510;Rwanda;MTN Rwanda
 63513;Rwanda;Airtel
 63517;Rwanda;KTRN
@@ -1212,7 +1230,7 @@
 70401;Guatemala;Claro
 70402;Guatemala;Tigo
 70403;Guatemala;Claro
-70405;Guatemala;INTELFON
+70405;Guatemala;RED/INTELFON
 70601;El Salvador;Claro
 70602;El Salvador;Digicel
 70603;El Salvador;Tigo
@@ -1237,7 +1255,7 @@
 71610;Peru;Claro
 71615;Peru;Bitel
 71617;Peru;Entel
-722010;Argentina;Movistar
+722010;Argentina;Movistar & Tuenti
 72201;Argentina;Tuenti
 722034;Argentina;Personal
 722040;Argentina;Globalstar
