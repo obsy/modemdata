@@ -47,7 +47,6 @@ if json_is_a "cell-info" array; then
 						COPS_NUM=$VAL
 						_plmn_mcc=${COPS_NUM:0:3}
 						_plmn_mnc=${COPS_NUM:3:3}
-						_plmn_mnc=$(printf "%02d" $_plmn_mnc)
 						;;
 					"tac")
 						_TAC=$VAL
@@ -129,6 +128,9 @@ REG=$(jsonfilter -s "$T" -q -e "@.modem['3gpp']['registration-state']")
 case "$REG" in
 	"home")
 		_registration=1
+		;;
+	"roaming")
+		_registration=5
 		;;
 	*)
 		_registration=0
